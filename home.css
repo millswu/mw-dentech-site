@@ -172,11 +172,10 @@ h1, h2, h3 { margin: 0; text-wrap: balance; }
 .text-link { justify-self: start; margin-top: 4px; color: var(--teal); font-size: 15px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .text-link:hover { text-decoration-thickness: 2px; }
 
-/* Steps */
-.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); counter-reset: step; }
-.steps li { counter-increment: step; display: grid; align-content: start; gap: 10px; padding-top: 20px; border-top: 1px solid var(--ink); }
-.steps li::before { content: counter(step); font-size: 40px; font-weight: 300; line-height: 1; color: var(--teal); font-variant-numeric: tabular-nums lining-nums; margin-bottom: 10px; }
-.steps p { font-size: 15px; color: var(--steel); max-width: 30em; }
+/* How we work */
+.how { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); }
+.how article { display: grid; align-content: start; gap: 10px; padding-top: 20px; border-top: 1px solid var(--ink); }
+.how p { font-size: 15px; color: var(--steel); max-width: 30em; }
 
 /* Trial case */
 .trial-grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(32px, 5vw, 72px); align-items: start; }
@@ -244,7 +243,7 @@ h1, h2, h3 { margin: 0; text-wrap: balance; }
   .spec dd { margin: 0; font-size: 22px; text-align: right; }
   .catalog > li { grid-template-columns: 112px minmax(0, 1fr); gap: 16px 18px; padding: 22px 0; }
   .variants li { font-size: 15px; }
-  .cases, .steps { grid-template-columns: 1fr; }
+  .cases, .how { grid-template-columns: 1fr; }
   .cases article:last-child { max-width: none; }
   .footer-grid { grid-template-columns: 1fr; }
   .footer-links { justify-content: flex-start; }
